@@ -2,6 +2,13 @@
 
 A streamlined browser application to help software job seekers organize, track, and monitor their application pipeline through all recruitment stages.
 
+
+## Preview
+
+![Job-Application-Tracker Preview](./docs/preview.png)
+
+> **Live Demo:** [https://aminur167.github.io/Job-Application-Tracker/](https://aminur167.github.io/Job-Application-Tracker/)
+
 ## Features
 
 - **Stage Tracking**: Organize positions by status: *Wishlist*, *Applied*, *Interview*, *Offered*, *Rejected*.
